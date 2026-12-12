@@ -6,7 +6,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/iterativerecursion.svg)](https://pypi.org/project/iterativerecursion/)
 [![Python versions](https://img.shields.io/pypi/pyversions/iterativerecursion.svg)](https://pypi.org/project/iterativerecursion/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/iterativerecursion)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/iterativerecursion)
 
 *A Python module to simulate recursive function calls using iteration, providing explicit control over execution flow and avoiding stack overflow issues.*
 
